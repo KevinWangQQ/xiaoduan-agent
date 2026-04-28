@@ -1,0 +1,28 @@
+# Secrets / personal
+auth-*.json
+auth-state.json
+auth-profiles.json
+models.json
+portfolio.md
+*.secrets
+*secret*
+*token*
+*.env
+.env.*
+.DS_Store
+
+# Personal memory / private indices
+memory/
+_backup_v1/
+.cache/
+.cursor/
+.vscode/
+
+# Copyrighted material (don't ship original PDFs)
+*.pdf
+
+# OS / editor cruft
+*.swp
+*.swo
+*~
+Thumbs.db
